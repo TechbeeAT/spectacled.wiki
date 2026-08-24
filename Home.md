@@ -1,0 +1,20 @@
+Welcome to the spectacled wiki!
+
+# Accounts & Logins
+
+Murena Partner program
+https://murena.com/affiliate-login/
+Login: techbee / ...!Murena
+
+Murena Workspace (with Nextcloud)
+https://accounts.murena.io/
+Login: patrick.lang / ...!Murena
+
+Wölkli Cloud
+https://cloud.woelkli.com/
+Login: patrick.lang85@gmail.com / ...!Wolki
+
+Tab.Digital
+https://fie.nl.tabdigital.cloud/
+Login: patrick.lang85@gmail.com / ...!T
+
