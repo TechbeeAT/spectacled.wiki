@@ -2,6 +2,10 @@ Welcome to the spectacled wiki!
 
 # Accounts & Logins
 
+Fastmail / PartnerStack program
+https://dash.partnerstack.com/fastmail/application
+Login: patrick@techbee.at / ...!PS
+
 Murena Partner program
 https://murena.com/affiliate-login/
 Login: techbee / ...!Murena
