@@ -14,6 +14,10 @@ Murena Workspace (with Nextcloud)
 https://accounts.murena.io/
 Login: patrick.lang / ...!Murena
 
+Infomaniak
+https://manager.infomaniak.com/v3/827542/ng/admin3/reseller-program/4350/dashboard
+Login: patrick@techbee.at / ...!I
+
 Wölkli Cloud
 https://cloud.woelkli.com/
 Login: patrick.lang85@gmail.com / ...!Wolki
